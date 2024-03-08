@@ -27,3 +27,11 @@ ci.yml
 ```
 
 이를 설정하려면 GitHub 리포지토리의 'Settings' > 'Secrets'로 이동하고 'New repository secret'을 클릭하여 AZURE_USERNAME과 AZURE_PASSWORD를 추가합니다.
+
+---
+
+# 현재 발생중인 인증 문제
+
+```
+unauthorized: {"errors":[{"code":"UNAUTHORIZED","message":"authentication required, visit https://aka.ms/acr/authorization for more information."}]}
+```
